@@ -29,3 +29,12 @@ Generative Recipe Creator is a Python-based web application built using Streamli
 
 ## Project Purpose
 To help users discover practical Indian recipes using ingredients available at home.
+
+
+## Application Screenshots
+
+### Home Page
+![Application Home Page](app-home.webp)
+
+### Recipe Suggestions
+![Recipe Results](recipe-results.webp)
