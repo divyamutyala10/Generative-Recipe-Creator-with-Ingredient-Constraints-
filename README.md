@@ -34,7 +34,7 @@ To help users discover practical Indian recipes using ingredients available at h
 ## Application Screenshots
 
 ### Home Page
-![Application Home Page](app-home.webp)
+![Application Home Page](app-home.webp.png)
 
 ### Recipe Suggestions
-![Recipe Results](recipe-results.webp)
+![Recipe Results](recipe-results.webp.png)
